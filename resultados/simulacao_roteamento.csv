@@ -1,0 +1,5 @@
+cenario,frac_no_menor,custo_relativo,latencia_relativa,complexos_no_menor,economia_custo_pct,reducao_latencia_pct,prompts_teste,complexos_no_teste
+tudo_no_maior,0.0,1.0,1.0,0,0.0,0.0,14496,3917
+roteador_tfidf_regressao_logistica,0.749,0.4008,0.6255,405,59.92,37.45,14496,3917
+roteador_estrutural_svd_hist_gradient_boosting,0.7355,0.4116,0.6322,176,58.84,36.78,14496,3917
+regra_perfeita,0.7298,0.4162,0.6351,0,58.38,36.49,14496,3917

@@ -1,0 +1,40 @@
+# Dados brutos e tabelas geradas (grandes; baixe da fonte original)
+data/raw/
+data/delta/
+data/tiktoken_cache/
+data/
+
+# Ambiente Python
+.venv/
+venv/
+env/
+
+# MLflow local
+mlruns/
+mlflow.db
+mlartifacts/
+
+# Scripts auxiliares de montagem
+_build/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Spark local
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Segredos
+.env
+.env.*
+*.pem
